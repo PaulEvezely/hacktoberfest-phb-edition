@@ -5,5 +5,6 @@
 - Francisco Alves Ribeiro Neto -  [Insta]() & [Github]()
 - Willamy Josue Santos Serejo -  [Insta]() & [Github]()
 - Celenny Christyne do Nascimento Sousa -  [Insta]() & [Github]()
+- Paulo Henrique Alves Vieira -  [Insta](https://www.instagram.com/pauloh_alves38/) & [Github](https://github.com/PaulEvezely)
 
 # Participantes HacktoberFest PHB Edition 2025
